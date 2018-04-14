@@ -48,8 +48,8 @@ def compute_box_sites(width, height, tile_size):
     
     tiles_across = numpy.empty(n_boxes, dtype = int)
     tiles_down = numpy.empty(n_boxes, dtype = int)
-    numpy.ceil(width / tile_size, tiles_across)
-    numpy.ceil(height / tile_size, tiles_down)
+    numpy.ceil(width / tile_size, tiles_across, casting='unsafe')
+    numpy.ceil(height / tile_size, tiles_down, casting='unsafe')
     
     offset_x = ((-tiles_across) / 2) + 1
     offset_y = ((-tiles_down) / 2) + 1
