@@ -3,6 +3,10 @@
 
 Old code for graph layout and an interactive UI using OpenGL and Qt.
 
+
+![Screenshot](screenshot.png)
+
+
 ### Dependencies for the stand-alone layout algorithm demo:
 
 On Ubuntu 12.04 LTS, you'll probably need these:
